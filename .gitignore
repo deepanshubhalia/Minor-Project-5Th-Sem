@@ -1,0 +1,11 @@
+archive.zip
+models/
+data/
+ui/uploads/
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+env/
+.env
